@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Random Group Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="landscape-container">
+        <div class="landscape-left">
+            <div class="logo-animated">
+                <img src="groupmates.jpg" alt="Random Group Generator Logo">
+            </div>
+            <h1 class="logo-title">Random Group Generator</h1>
+        </div>
+        <div class="landscape-right">
+            <div class="form-card dashboard-card">
+                <div class="user-badge" id="currentUserDisplay">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <span>User</span>
+                </div>
+
+                <h2>Dashboard</h2>
+                <p class="subtitle">Create random groups from your list of names</p>
+
+                <div class="dashboard-grid">
+                    <button onclick="window.location.href='generate.html'" class="btn btn-primary btn-large">
+                        <span>Generate Groups</span>
+                    </button>
+
+                    <button onclick="window.location.href='history.html'" class="btn btn-accent btn-large">
+                        <span>View History</span>
+                    </button>
+                </div>
+
+                <button onclick="logout()" class="btn btn-secondary btn-large">
+                    <span>Logout</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

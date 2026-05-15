@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Groups - Random Group Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="groupmates.jpg" alt="Random Group Generator Logo">
+            </div>
+            <h2>Generate Groups</h2>
+        </div>
+        <div class="content">
+            <div class="user-badge" id="currentUserDisplay">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                <span>User</span>
+            </div>
+
+            <!-- Step 1: Input Names -->
+            <div class="step active" id="step1">
+                <div class="step-header">
+                    <span class="step-number">1</span>
+                    <h3>Enter Names</h3>
+                </div>
+                <p class="subtitle">Enter names (one per line)</p>
+                <textarea id="names" placeholder=""></textarea>
+                <div class="step-actions">
+                    <button onclick="goToStep2()" class="btn btn-primary btn-block">
+                        <span>Next Step</span> &rarr;
+                    </button>
+                    <a href="dashboard.html" class="btn btn-secondary">&larr; Back to Dashboard</a>
+                </div>
+            </div>
+
+            <!-- Step 2: Set Group Count and Names -->
+            <div class="step" id="step2">
+                <div class="step-header">
+                    <span class="step-number">2</span>
+                    <h3>Set Groups</h3>
+                </div>
+                <p class="subtitle">How many groups do you want?</p>
+                <div class="input-group">
+                    <label for="groupCount">Number of Groups</label>
+                    <input type="number" id="groupCount" min="1" placeholder="e.g., 3" />
+                </div>
+                <div class="input-group">
+                    <label>Group Names (optional)</label>
+                    <div id="groupNamesContainer"></div>
+                </div>
+                <div class="step-actions step-actions-col">
+                    <button onclick="generateGroups()" class="btn btn-primary btn-xl">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        <span>Generate Groups</span>
+                    </button>
+                    <button onclick="goToStep1()" class="btn btn-secondary">&larr; Back</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Results -->
+            <div class="step" id="step3">
+                <div class="step-header">
+                    <span class="step-number">3</span>
+                    <h3>Generated Groups</h3>
+                </div>
+                <div class="saved-notice" id="savedNotice">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 12 18 12 15 8"></polyline></svg>
+                    <span>Saved to history!</span>
+                </div>
+
+                <!-- Buttons moved to the top -->
+                <div class="step-actions step-actions-top">
+                    <button onclick="resetGenerator()" class="btn btn-success">
+                        <span>New Groups</span>
+                    </button>
+                    <button onclick="goBackToStep2()" class="btn btn-secondary">
+                        <span>&larr; Back</span>
+                    </button>
+                    <a href="dashboard.html" class="btn btn-secondary">Dashboard</a>
+                    <button onclick="logout()" class="btn btn-secondary">Logout</button>
+                </div>
+
+                <div id="output"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

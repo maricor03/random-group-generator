@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Random Group Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="landscape-container">
+        <div class="landscape-left">
+            <div class="logo-animated">
+                <img src="groupmates.jpg" alt="Random Group Generator Logo">
+            </div>
+            <h1 class="logo-title">Random Group Generator</h1>
+        </div>
+        <div class="landscape-right">
+            <div class="form-card">
+                <h2>Log In</h2>
+                <p class="subtitle">Sign in to access your group generator</p>
+
+                <div class="input-group">
+                    <label for="loginUsername">Username</label>
+                    <input type="text" id="loginUsername" placeholder="Enter your username" />
+                </div>
+
+                <div class="input-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" />
+                </div>
+
+                <div class="error-msg" id="loginError">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    <span>Invalid username or password</span>
+                </div>
+
+                <button onclick="login()" class="btn btn-primary btn-block">
+                    <span>Login</span>
+                </button>
+
+                <div class="footer">
+                    <p>Don't have an account?</p>
+                    <a href="register.html" class="link">Create account &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
